@@ -1,0 +1,45 @@
+#taskbar li:hover *, 
+#taskbar li:hover, 
+#searchIcon:hover, 
+.selects li:hover {
+    color: var(--textColor);
+}
+
+#needs li:hover, 
+.recent-item:hover, 
+.msg:hover {
+    border: var(--border-hover);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.04);
+    transform: translateY(-2px);
+}
+
+.container-app:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.container-app.full:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.msg:hover .msg-more {
+    box-shadow: var(--shadow);
+}
+
+input[type='text'], 
+input[type='password'] {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    padding: 10px 14px;
+    background-color: var(--bc2);
+    color: var(--textColor);
+    outline: none;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type='text']:focus, 
+input[type='password']:focus {
+    border-color: var(--primary);
+    box-shadow: var(--focus);
+}

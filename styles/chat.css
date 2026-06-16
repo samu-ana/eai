@@ -1,0 +1,62 @@
+.chatsGroup {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.msg {
+    border-radius: 12px;
+    padding: 12px 18px;
+    background-color: var(--bc2);
+    border: var(--border);
+    position: relative;
+    max-width: 85%;
+}
+
+.msg * {
+    font-size: 12pt;
+}
+
+.msg:not(:first-of-type) {
+    margin-top: 8px;
+}
+
+.msg-more {
+    position: absolute;
+    left: calc(100% + 8px);
+    top: 50%;
+    transform: translateY(-50%);
+    border: var(--border);
+    background-color: var(--bc2);
+    border-radius: 99px;
+    padding: 6px;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.msg-more:hover {
+    background-color: var(--bc);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+.msg-head, .msg-body, .msg-body > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 0;
+    gap: 8px;
+}
+
+.msg-head * {
+    font-weight: 600;
+    color: var(--textColor);
+}
+
+.msg-hour {
+    font-size: 11pt;
+    color: var(--textColor2);
+}
+
+.msg-status {
+    color: var(--secundary);
+}

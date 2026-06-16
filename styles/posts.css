@@ -1,0 +1,143 @@
+#allPosts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 12px; 
+}
+
+#allVideos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 12px; 
+}
+
+#allPosts .more, 
+#allVideos .more {
+    grid-column: 1 / -1;
+    color: var(--textColor);
+    margin: 8px 0;
+}
+
+.post-img, 
+.post-video {
+    background-color: var(--bc);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.post, 
+.video {
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.post:hover:not(.full), 
+.video:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.post.full, 
+.video.full {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 999;
+    view-transition-name: post-full;
+    background-color: var(--bc2);
+    border-radius: 0;
+    overflow-y: auto;
+    padding: 40px;
+}
+
+.post-text, 
+.close-post, 
+.post-head {
+    display: none;
+    padding: 12px 0;
+}
+
+.post.full .post-text, 
+.post.full .close-post, 
+.video.full .post-text, 
+.video.full .close-post {
+    display: block;
+}
+
+.post.full .post-head, 
+.video.full .post-head {
+    display: flex;
+}
+
+.post-head {
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: var(--border);
+    margin-bottom: 20px;
+}
+
+.post-date {
+    font-size: 11pt;
+    color: var(--textColor2);
+}
+
+.post.full .post-img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border: var(--border);
+    border-radius: 12px;
+    aspect-ratio: 1 / 1;
+    margin: 20px auto;
+}
+
+.video.full .post-video {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border: var(--border);
+    border-radius: 12px;
+    aspect-ratio: 1 / 1.25;
+    margin: 20px auto;
+}
+
+.post-title {
+    font-weight: 600;
+    font-size: 16pt;
+    color: var(--textColor);
+}
+
+.post-desc {
+    font-size: 12pt;
+    line-height: 1.6;
+    color: var(--textColor4);
+    margin: 16px 0;
+}
+
+.post-tag {
+    font-size: 11pt;
+    color: var(--textColor3);
+    font-weight: 500;
+}
+
+.post-tag::before {
+    content: '#';
+}
+
+.close-post {
+    cursor: pointer;
+    user-select: none;
+    font-weight: 500;
+    color: var(--textColor2);
+    text-align: right;
+}
+
+.close-post:hover {
+    color: var(--textColor);
+}

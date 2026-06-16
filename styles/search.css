@@ -1,0 +1,33 @@
+#searchArea {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 40px;
+    padding-top: 0;
+    width: 100%;
+}
+
+#searchArea .input-container {
+    flex: 1;
+}
+
+#searchIcon {
+    cursor: pointer;
+    user-select: none;
+    color: var(--textColor2);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#searchIcon:hover {
+    color: var(--textColor);
+}
+
+.toHome {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}

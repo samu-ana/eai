@@ -1,0 +1,200 @@
+@import url(styles/models.css);
+@import url(styles/posts.css);
+@import url(styles/greeting.css);
+@import url(styles/effects.css);
+@import url(styles/animations.css);
+@import url(styles/search.css);
+@import url(styles/wallet.css);
+@import url(styles/needs.css);
+@import url(styles/input.css);
+@import url(styles/buttons.css);
+@import url(styles/recent.css);
+@import url(styles/chat.css);
+@import url(styles/app.css);
+@import url(styles/taskbar.css);
+@import url(styles/modal.css);
+@import url(styles/default_design.css);
+@import url(styles/bus.css);
+
+@import url('https://googleapis.com');
+
+:root {
+    --bc: #f4f5f6;
+    --bc2: #ffffff;
+    --bc-gradient: linear-gradient(160deg, rgba(var(--secundary-rgb), 0.25), var(--bc) 50%);
+    --color1: #e4e7eb;
+    --primary: #000000;
+    --secundary-rgb: 5, 95, 252;
+    --secundary: rgb(var(--secundary-rgb));
+    --border: 1px solid rgba(0, 0, 0, 0.04);
+    --border-focus: 1px solid #000000;
+    --border-hover: 1px solid rgba(0, 0, 0, 0.15);
+    --textColor: #09090b;
+    --textColor2: #71717a;
+    --textColor3: #a1a1aa;
+    --textColor4: #27272a;
+    --focus: 0 0 20px -7px rgb(5, 96, 252);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.02), 0 8px 24px rgba(0, 0, 0, 0.04);
+    --inner-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+    --phantom: rgba(0, 0, 0, 0.02);
+}
+
+@property --angle {
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 400;
+    font-size: 13pt;
+    letter-spacing: -0.02em;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--bc);
+    background-image: var(--bc-gradient); /* Garante o gradiente em todas as telas */
+    background-attachment: fixed;          /* Evita que o gradiente corte ao rolar a página */
+    color: var(--textColor);
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    position: relative;
+}
+
+/* Camada isolada apenas para a malha na Home */
+body.home::before {
+    content: "";
+    position: fixed; /* fixo para cobrir a tela inteira mesmo com scroll */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;    /* Fica atrás do conteúdo, mas acima do gradiente do body */
+    
+    /* Escuta a variável injetada pelo JavaScript */
+    background-image: var(--malha-canvas, none);
+    background-repeat: repeat;
+    
+    /* Aplica o Fade perfeito na malha */
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 80%);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 80%);
+    
+    pointer-events: none; 
+}
+
+label {
+    display: inline-block;
+    font-weight: 500;
+    font-size: 13pt;
+    color: var(--textColor);
+}
+
+section, #taskbar {
+    padding: 40px;
+}
+
+main {
+    padding-bottom: 16vh;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+#title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#title {
+    padding: 40px;
+    padding-bottom: 0;
+}
+
+#change {
+    display: inline-block;
+}
+
+#changeProfile {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: default;
+    user-select: none;
+}
+
+#changeProfile {
+    width: max-content;
+}
+
+strong {
+    font-weight: 600;
+}
+
+button {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 12px 24px;
+    outline: none;
+    font-weight: 500;
+    background-color: var(--primary);
+    color: #ffffff;
+    margin: 16px 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    width: 100%;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+h1, h2 {
+    font-weight: 600;
+}
+
+h2 {
+    color: var(--textColor);
+    font-size: 16pt;
+    letter-spacing: -0.02em;
+}
+
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+} 
+
+#personalData label {
+    color: var(--textColor2);
+    padding: 6px 0;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--textColor3);
+}

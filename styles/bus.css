@@ -1,0 +1,50 @@
+.bus-category-block {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.bus-category-block h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--textColor2);
+    padding: 24px 0 8px 0;
+}
+
+.bus-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bc2);
+    border: var(--border);
+    padding: 18px 24px;
+    border-radius: 14px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.bus-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 40%;
+    background-color: var(--textColor3);
+    border-radius: 0 4px 4px 0;
+    transition: height 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bus-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03), inset 0 0 0 1px var(--primary);
+}
+
+.bus-card:hover::before {
+    height: 100%;
+    background-color: var(--primary);
+}

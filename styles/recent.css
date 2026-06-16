@@ -1,0 +1,34 @@
+#recent ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.recent-item {
+    text-align: left;
+    display: flex;
+    align-items: center;
+    background-color: var(--bc2);
+    border: var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.recent-item span {
+    padding: 16px;
+    font-size: 12pt;
+}
+
+.recent-item span:first-of-type {
+    border-right: var(--border);
+    min-width: 100px;
+    color: var(--textColor2);
+    font-weight: 500;
+    text-align: center;
+}
+
+.recent-item span:last-of-type {
+    color: var(--textColor);
+    flex: 1;
+}

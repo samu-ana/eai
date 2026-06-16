@@ -1,0 +1,21 @@
+input[type='text'], 
+input[type='password'] {
+    border: var(--border);
+    border-radius: 12px;
+    padding: 12px 4px;
+    width: 100%;
+    outline: none;
+    margin: 12px 0;
+    background-color: transparent;
+    color: var(--textColor);
+}
+
+header input::placeholder {
+    color: var(--textColor2);
+}
+
+::placeholder {
+    color: var(--textColor3);
+    font-size: 12pt;
+    opacity: 1;
+}

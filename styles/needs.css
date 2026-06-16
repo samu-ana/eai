@@ -1,0 +1,35 @@
+#needs ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 16px;
+    width: 100%;
+    height: 100%;
+    margin: 12px 0 24px 0;
+    padding: 0;
+}
+
+#needs li {
+    background-color: var(--bc2);
+    border: var(--border);
+    border-radius: 14px;
+    padding: 20px 16px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    font-size: 10pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--textColor);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#needs li .msr {
+    font-size: 22pt;
+    color: var(--textColor2);
+    margin-bottom: 10px;
+    text-shadow: none;
+}

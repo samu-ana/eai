@@ -1,0 +1,55 @@
+.current-balance {
+    background-color: var(--bc2);
+    border: var(--border);
+    color: var(--textColor);
+    padding: 32px 24px;
+    margin: 16px 0;
+    display: block;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    cursor: default;
+}
+
+.current-balance strong {
+    font-size: 11pt;
+    font-weight: 500;
+    color: var(--textColor2);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 16px 0;
+}
+
+.actions button {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.foreign-currencies span {
+    font-size: 12pt;
+    padding: 12px;
+    text-align: left;
+    margin: 8px 0;
+    display: block;
+    color: var(--textColor4);
+}
+
+.all-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 8px 0;
+}

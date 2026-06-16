@@ -1,0 +1,62 @@
+#greatings {
+    font-size: 12pt;
+    text-align: center;
+    padding: 16px;
+    color: var(--textColor2);
+}
+
+#greatings span {
+    font-size: 15pt;
+    color: var(--textColor);
+    font-weight: 600;
+}
+
+.profile-type {
+    color: var(--textColor3);
+    padding-bottom: 24px;
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.shortcut {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    width: 100%;
+}
+
+.shortcut button {
+    margin: 0;
+    position: relative;
+    width: 100%;
+    justify-content: flex-start;
+    padding: 14px 20px;
+    background-color: var(--bc2);
+    color: var(--textColor);
+    border: var(--border);
+}
+
+.shortcut button:hover {
+    background-color: var(--bc);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+.shortcut button.active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: transparent;
+}
+
+.shortcut button span {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 11pt;
+    color: var(--textColor3);
+}
+
+.shortcut button.active span {
+    color: rgba(255, 255, 255, 0.7);
+}

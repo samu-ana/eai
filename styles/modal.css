@@ -1,0 +1,52 @@
+.background-modal {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-content {
+    background-color: var(--bc2);
+    border: var(--border);
+    padding: 32px;
+    border-radius: 20px;
+    width: max-content;
+    max-width: 90%;
+    height: max-content;
+    max-height: 90vh;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.02);
+    animation: modalEntrada 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#labelBankPassword span {
+    font-size: 11pt;
+    color: var(--textColor2);
+    font-weight: 400;
+    margin-left: 6px;
+}
+
+@keyframes modalEntrada {
+    from { 
+        transform: scale(0.96) translateY(10px); 
+        opacity: 0; 
+    }
+    to { 
+        transform: scale(1) translateY(0); 
+        opacity: 1; 
+    }
+}
